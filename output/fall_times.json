@@ -1,0 +1,32 @@
+{
+  "video": "WhatsApp Video 2026-05-08 at 7.15.25 PM.mp4",
+  "fps": 29.98870161225578,
+  "frames": 1021,
+  "duration_s": 34.046,
+  "pins": {
+    "red": {
+      "fall_time_s": 32.012,
+      "fallen": true,
+      "first_seen_s": 32.012,
+      "last_seen_s": 32.112
+    },
+    "yellow": {
+      "fall_time_s": 11.638,
+      "fallen": true,
+      "first_seen_s": 11.638,
+      "last_seen_s": 11.738
+    },
+    "blue": {
+      "fall_time_s": 7.87,
+      "fallen": true,
+      "first_seen_s": 0.0,
+      "last_seen_s": 7.97
+    },
+    "green": {
+      "fall_time_s": null,
+      "fallen": false,
+      "first_seen_s": 0.0,
+      "last_seen_s": 21.942
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "video": "WhatsApp Video 2026-05-08 at 7.53.16 PM.mp4",
+  "fps": 30.036132791553527,
+  "frames": 918,
+  "duration_s": 30.563,
+  "pins": {
+    "blue": {
+      "fall_time_s": 25.569,
+      "fallen": true,
+      "first_seen_s": 0.067,
+      "last_seen_s": 25.669
+    },
+    "yellow": {
+      "fall_time_s": 13.018,
+      "fallen": true,
+      "first_seen_s": 0.067,
+      "last_seen_s": 13.118
+    },
+    "red": {
+      "fall_time_s": 4.994,
+      "fallen": true,
+      "first_seen_s": 4.994,
+      "last_seen_s": 5.094
+    }
+  }
+}

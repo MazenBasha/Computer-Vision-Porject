@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE / tooling
+.claude/
+.idea/
+.vscode/
+
+# Dataset (vendored from Roboflow, too large for the repo)
+dataset/
+
+# Training weight checkpoints (best.pt is shipped at models/yolov8n.pt instead)
+runs/train/*/weights/
+
+# Exploration / scratch outputs
+output/frames_check/
+output/check_frame_*.jpg
+output/mask_*.png
+output/sample_points.jpg
+output/tilt_history.csv
+output/train_log*.txt
+output/test_log.txt
+
+# OS junk
+Thumbs.db
+.DS_Store
